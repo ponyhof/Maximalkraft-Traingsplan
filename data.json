@@ -2986,23 +2986,23 @@
     "2026-12-24:bp-a1": {
       "rows": [
         {
-          "kg": "",
-          "reps": "5",
-          "done": true
-        },
-        {
-          "kg": "",
+          "kg": "55",
           "reps": "4",
           "done": true
         },
         {
-          "kg": "",
-          "reps": "",
+          "kg": "55",
+          "reps": "4",
+          "done": true
+        },
+        {
+          "kg": "55",
+          "reps": "4",
           "done": false
         },
         {
-          "kg": "",
-          "reps": "",
+          "kg": "55",
+          "reps": "4",
           "done": false
         }
       ],
