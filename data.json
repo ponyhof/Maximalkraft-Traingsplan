@@ -2987,8 +2987,8 @@
       "rows": [
         {
           "kg": "60",
-          "reps": "",
-          "done": false
+          "reps": "5",
+          "done": true
         },
         {
           "kg": "60",
