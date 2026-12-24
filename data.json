@@ -3070,8 +3070,8 @@
         },
         {
           "kg": "0",
-          "reps": "3",
-          "done": false
+          "reps": "2",
+          "done": true
         }
       ],
       "mode": "barbell",
