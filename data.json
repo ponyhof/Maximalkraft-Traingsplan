@@ -3029,7 +3029,7 @@
         {
           "kg": "22",
           "reps": "5",
-          "done": false
+          "done": true
         }
       ],
       "mode": "dumbbell",
