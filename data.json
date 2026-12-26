@@ -3134,13 +3134,13 @@
       "rows": [
         {
           "kg": "8",
-          "reps": "10",
-          "done": false
+          "reps": "12",
+          "done": true
         },
         {
           "kg": "8",
           "reps": "10",
-          "done": false
+          "done": true
         },
         {
           "kg": "8",
