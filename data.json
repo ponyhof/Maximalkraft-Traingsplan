@@ -16,7 +16,8 @@
     "2026-11-08": "bp",
     "2026-11-14": "dl",
     "2026-11-20": "sq",
-    "2026-12-24": "bp"
+    "2026-12-24": "bp",
+    "2026-12-26": "dl"
   },
   "logs": {
     "2026-07-29:sq-a1": {
@@ -3076,6 +3077,100 @@
       ],
       "mode": "barbell",
       "notes": "Schoulderpress mehr Gewicht"
+    },
+    "2026-12-26:dl-a1": {
+      "rows": [
+        {
+          "kg": "45",
+          "reps": "4",
+          "done": false
+        },
+        {
+          "kg": "40",
+          "reps": "0",
+          "done": false
+        },
+        {
+          "kg": "40",
+          "reps": "0",
+          "done": false
+        },
+        {
+          "kg": "40",
+          "reps": "0",
+          "done": false
+        }
+      ],
+      "mode": "barbell",
+      "notes": "Knie beim erste Dirchgang gespührt\nbesser aufwärmen und weniger gewichte\n"
+    },
+    "2026-12-26:dl-a2": {
+      "rows": [
+        {
+          "kg": "20",
+          "reps": "7",
+          "done": false
+        },
+        {
+          "kg": "22",
+          "reps": "4",
+          "done": false
+        },
+        {
+          "kg": "22",
+          "reps": "3",
+          "done": false
+        },
+        {
+          "kg": "22",
+          "reps": "3",
+          "done": false
+        }
+      ],
+      "mode": "dumbbell",
+      "notes": ""
+    },
+    "2026-12-26:dl-b1": {
+      "rows": [
+        {
+          "kg": "10",
+          "reps": "10",
+          "done": false
+        },
+        {
+          "kg": "8",
+          "reps": "10",
+          "done": false
+        },
+        {
+          "kg": "8",
+          "reps": "10",
+          "done": false
+        }
+      ],
+      "mode": "barbell",
+      "notes": ""
+    },
+    "2026-12-26:dl-b2": {
+      "rows": [
+        {
+          "kg": "0",
+          "reps": "5",
+          "done": false
+        },
+        {
+          "kg": "0",
+          "reps": "5",
+          "done": false
+        },
+        {
+          "kg": "0",
+          "reps": "5",
+          "done": false
+        }
+      ],
+      "mode": "barbell",
+      "notes": ""
     }
   },
   "lastKg": {
