@@ -3093,7 +3093,7 @@
         {
           "kg": "40",
           "reps": "4",
-          "done": false
+          "done": true
         },
         {
           "kg": "40",
@@ -3119,7 +3119,7 @@
         {
           "kg": "22",
           "reps": "3",
-          "done": true
+          "done": false
         },
         {
           "kg": "22",
